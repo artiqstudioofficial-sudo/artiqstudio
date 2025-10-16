@@ -1,1 +1,1 @@
-# SMA Plus Al Ghifari
+# ARTIQSTUDIO
