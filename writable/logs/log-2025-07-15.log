@@ -1,0 +1,15 @@
+CRITICAL - 2025-07-15 07:14:57 --> ParseError: syntax error, unexpected token "=>"
+in APPPATH/Helpers/Languages/english.php on line 295.
+ 1 APPPATH/Views/layouts/header.php(56): get_lang()
+ 2 SYSTEMPATH/View/View.php(228): include('/home/u281912959/domains/artiqstudio.id/public_html/artiqstudio/app/Views/layouts/header.php')
+ 3 SYSTEMPATH/View/View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1178): CodeIgniter\View\View->render()
+ 5 APPPATH/Views/service/socialmediamanajemen.php(4): view()
+ 6 SYSTEMPATH/View/View.php(228): include('/home/u281912959/domains/artiqstudio.id/public_html/artiqstudio/app/Views/service/socialmediamanajemen.php')
+ 7 SYSTEMPATH/View/View.php(231): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH/Common.php(1178): CodeIgniter\View\View->render()
+ 9 APPPATH/Controllers/Service/Service.php(27): view()
+10 SYSTEMPATH/CodeIgniter.php(941): App\Controllers\Service\Service->socialmediamanajemen()
+11 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController()
+12 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+13 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()

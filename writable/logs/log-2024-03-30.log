@@ -1,0 +1,100 @@
+ERROR - 2024-03-30 04:02:41 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u103657886_root'@'localhost' (using password: YES) in /Applications/MAMP/htdocs/smaplusalghifari/system/Database/MySQLi/Connection.php:185
+Stack trace:
+#0 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/MySQLi/Connection.php(185): mysqli->real_connect('localhost', 'u103657886_root', 'Lamasia1899#', 'u103657886_scho...', 3306, '', 0)
+#1 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Applications/MAMP/htdocs/smaplusalghifari/app/Controllers/Admin/Admin.php(12): CodeIgniter\Database\BaseConnection->query('SELECT name FRO...')
+#4 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(941): App\Controllers\Admin\Admin->dashboard()
+#5 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Admin))
+#6 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/MAMP/htdocs/smaplusalghifari/index.php(79): CodeIgniter\CodeIgniter->run()
+#8 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /Applications/MAMP/htdocs/smaplusalghifari/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Applications/MAMP/htdocs/smaplusalghifari/app/Controllers/Admin/Admin.php(12): CodeIgniter\Database\BaseConnection->query('SELECT name FRO...')
+#3 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(941): App\Controllers\Admin\Admin->dashboard()
+#4 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Admin))
+#5 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/MAMP/htdocs/smaplusalghifari/index.php(79): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-03-30 04:02:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 428.
+ 1 SYSTEMPATH/Database/BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Controllers/Admin/Admin.php(12): CodeIgniter\Database\BaseConnection->query('SELECT name FROM galleries')
+ 3 SYSTEMPATH/CodeIgniter.php(941): App\Controllers\Admin\Admin->dashboard()
+ 4 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Admin))
+ 5 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-03-30 04:16:20 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u103657886_root'@'localhost' (using password: YES) in /Applications/MAMP/htdocs/smaplusalghifari/system/Database/MySQLi/Connection.php:185
+Stack trace:
+#0 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/MySQLi/Connection.php(185): mysqli->real_connect('localhost', 'u103657886_root', 'Lamasia1899#', 'u103657886_scho...', 3306, '', 0)
+#1 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Applications/MAMP/htdocs/smaplusalghifari/app/Controllers/Blog/Blog.php(32): CodeIgniter\Database\BaseConnection->query('SELECT b.id, b....')
+#4 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(941): App\Controllers\Blog\Blog->blog()
+#5 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog\Blog))
+#6 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/MAMP/htdocs/smaplusalghifari/index.php(79): CodeIgniter\CodeIgniter->run()
+#8 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /Applications/MAMP/htdocs/smaplusalghifari/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Applications/MAMP/htdocs/smaplusalghifari/app/Controllers/Blog/Blog.php(32): CodeIgniter\Database\BaseConnection->query('SELECT b.id, b....')
+#3 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(941): App\Controllers\Blog\Blog->blog()
+#4 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog\Blog))
+#5 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/MAMP/htdocs/smaplusalghifari/index.php(79): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-03-30 04:16:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 428.
+ 1 SYSTEMPATH/Database/BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Controllers/Blog/Blog.php(32): CodeIgniter\Database\BaseConnection->query('SELECT b.id, b.title, b.img, b.content, t.name AS tag_name 
+            FROM blogs b 
+            INNER JOIN blog_tags bt ON bt.blog_id = b.id 
+            INNER JOIN tags t ON bt.tag_id = t.id
+            WHERE t.name LIKE "%%"
+            ORDER BY b.id DESC
+            LIMIT 5 OFFSET 0
+        ')
+ 3 SYSTEMPATH/CodeIgniter.php(941): App\Controllers\Blog\Blog->blog()
+ 4 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog\Blog))
+ 5 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-03-30 04:16:22 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u103657886_root'@'localhost' (using password: YES) in /Applications/MAMP/htdocs/smaplusalghifari/system/Database/MySQLi/Connection.php:185
+Stack trace:
+#0 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/MySQLi/Connection.php(185): mysqli->real_connect('localhost', 'u103657886_root', 'Lamasia1899#', 'u103657886_scho...', 3306, '', 0)
+#1 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Applications/MAMP/htdocs/smaplusalghifari/app/Controllers/Admin/Blog.php(11): CodeIgniter\Database\BaseConnection->query('SELECT id, name...')
+#4 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(941): App\Controllers\Admin\Blog->blog()
+#5 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#6 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /Applications/MAMP/htdocs/smaplusalghifari/index.php(79): CodeIgniter\CodeIgniter->run()
+#8 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /Applications/MAMP/htdocs/smaplusalghifari/system/Database/MySQLi/Connection.php:229
+Stack trace:
+#0 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(392): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Applications/MAMP/htdocs/smaplusalghifari/system/Database/BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Applications/MAMP/htdocs/smaplusalghifari/app/Controllers/Admin/Blog.php(11): CodeIgniter\Database\BaseConnection->query('SELECT id, name...')
+#3 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(941): App\Controllers\Admin\Blog->blog()
+#4 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#5 /Applications/MAMP/htdocs/smaplusalghifari/system/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 /Applications/MAMP/htdocs/smaplusalghifari/index.php(79): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-03-30 04:16:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 428.
+ 1 SYSTEMPATH/Database/BaseConnection.php(575): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH/Controllers/Admin/Blog.php(11): CodeIgniter\Database\BaseConnection->query('SELECT id, name FROM tags')
+ 3 SYSTEMPATH/CodeIgniter.php(941): App\Controllers\Admin\Blog->blog()
+ 4 SYSTEMPATH/CodeIgniter.php(502): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 5 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(79): CodeIgniter\CodeIgniter->run()
