@@ -639,7 +639,7 @@
             <div class="swiper ul-case-study-slider">
                 <div class="swiper-wrapper">
 
-                    <div class="swiper-slide">
+                    <!-- <div class="swiper-slide">
                         <div class="ul-case-study-item">
                             <div class="img">
                                 <img src="<?= base_url('public/assets/img/mdsi.png') ?>" alt="Aplikasi Danasyariah">
@@ -653,9 +653,9 @@
                                 <a href="#" class="ul-case-study-item-btn"><i class="flaticon-next-1"></i></a>
                             </div>
                         </div>
-                    </div>
+                    </div> -->
 
-                    <div class="swiper-slide">
+                    <!-- <div class="swiper-slide">
                         <div class="ul-case-study-item">
                             <div class="img">
                                 <img src="<?= base_url('public/assets/img/wdsi.png') ?>" alt="Web Danasyariah">
@@ -669,7 +669,7 @@
                                 <a href="#" class="ul-case-study-item-btn"><i class="flaticon-next-1"></i></a>
                             </div>
                         </div>
-                    </div>
+                    </div> -->
 
                     <div class="swiper-slide">
                         <div class="ul-case-study-item">
@@ -703,7 +703,7 @@
                         </div>
                     </div>
 
-                    <div class="swiper-slide">
+                    <!-- <div class="swiper-slide">
                         <div class="ul-case-study-item">
                             <div class="img">
                                 <img src="<?= base_url('public/assets/img/mobile-apps/marlinda/marlinda.jpg') ?>" alt="Aplikasi Marlinda">
@@ -717,7 +717,7 @@
                                 <a href="#" class="ul-case-study-item-btn"><i class="flaticon-next-1"></i></a>
                             </div>
                         </div>
-                    </div>
+                    </div> -->
 
                 </div>
             </div>
